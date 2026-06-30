@@ -40,6 +40,20 @@ public class EmployeeRegistrationApp {
 		
 		System.out.println("Data is saved in the file : employee_data.txt");
 		
+		System.out.println("--------TESTCASE2-----------------------");
+		AuthenticationService authService = new AuthenticationService();
+        Session session = authService.login();
+        if (session != null) {
+            System.out.println(session);
+            if (session.isExpired()) {
+                System.out.println("Session Expired.");
+            } else {
+                System.out.println("Session Active.");
+            }
+        } else {
+            System.out.println("Login Failed.");
+        }
+
 	} catch (FileNotFoundException e) {
 		// TODO Auto-generated catch block
 		e.printStackTrace();
