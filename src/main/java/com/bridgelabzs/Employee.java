@@ -8,6 +8,11 @@ private String name;
 private String email;
 private String phone;
 private UserAccount account;
+
+public Employee(String empId, String name) {
+	this.empId = empId;
+	this.name = name;
+}
 public Employee(String empId, String name, String email, String phone, UserAccount account) {
 	super();
 	this.empId = empId;
