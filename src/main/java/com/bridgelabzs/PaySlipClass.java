@@ -55,5 +55,7 @@ return c1.empId.equals(empId) && c1.empName.equals(empName) && c1.month.equals(m
    public double getNetPay() {
     return netPay;
    }
-
+public String monthAndSalary(){
+	return month+" : "+netPay;
+}
 }

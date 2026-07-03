@@ -26,6 +26,5 @@ public class Payslip {
         +"Net Pay"+components.netPay+"\n"
         +"===================================================="+"\n";
 
-    }
-    
+    }   
 }
